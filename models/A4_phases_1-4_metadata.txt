@@ -1,0 +1,14 @@
+MANIFEST: A4_phases_1-4
+PHASES                 : 1, 2, 3, 4
+WINDOW PACKETS         : 100
+TRACES (EXECUTIONS)    : 1120
+SNAPSHOTS (WINDOWS)    : 148348
+CONFIGURATIONS         : 24
+GRANULARITY            : low
+QTY LEVELS             : +2, +1, 0, -1, -2, -3 (q = min(q_r, q_d); Table I)
+  L4_D10   states=4433 qd_unique=8891  qd_episodes=62549  cf_records=268065 action_coverage=97.8% good_share=0.850
+  L10_D10  states=4433 qd_unique=8891  qd_episodes=62549  cf_records=268065 action_coverage=97.8% good_share=0.910
+  L1_D50   states=4433 qd_unique=8891  qd_episodes=62549  cf_records=268065 action_coverage=97.8% good_share=0.510
+  L2_D5    states=4433 qd_unique=8891  qd_episodes=62549  cf_records=268065 action_coverage=97.8% good_share=0.510
+  L5_D15   states=4433 qd_unique=8891  qd_episodes=62549  cf_records=268065 action_coverage=97.8% good_share=0.850
+  L5_D80   states=4433 qd_unique=8891  qd_episodes=62549  cf_records=268065 action_coverage=97.8% good_share=0.850

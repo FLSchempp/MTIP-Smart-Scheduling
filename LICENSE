@@ -1,0 +1,20 @@
+SPDX-License-Identifier: MIT
+
+Copyright (c) 2026 Francisco Luque-Schempp, Delia Rico, Maria-del-Mar Gallardo,
+Laura Panizo, and Pedro Merino (ITIS Software, Universidad de Malaga, Spain).
+
+The AutomAdapt-MTIP scheduling scripts, learned automata models, mobility
+scenario configurations, and experimental evaluation datasets in this
+repository are released under the permissive MIT open-source license:
+
+1. Reuse, modification, and redistribution (with or without changes) for
+   academic, research, or commercial purposes are permitted free of charge,
+   provided that the above copyright notice and this license notice are
+   retained in all copies or substantial portions of the software and data.
+
+2. These artifacts are provided on an "as-is" basis without warranties or
+   liability of any kind, express or implied.
+
+Note: As stated in Section IV-E of the accompanying paper, the core MTIP
+transport-protocol binaries (CONTROLLER_param / DEVICE_param) are subject to
+separate institutional licensing clearance and are not part of this license.
